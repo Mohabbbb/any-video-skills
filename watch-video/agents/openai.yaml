@@ -1,0 +1,4 @@
+interface:
+  display_name: "Watch Video — Any Video Skills"
+  short_description: "Review video evidence and learn reusable methods"
+  default_prompt: "Use $watch-video to review this video and extract its method with timestamped evidence."

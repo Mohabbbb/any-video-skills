@@ -1,0 +1,4 @@
+interface:
+  display_name: "Any Video — Trading Research"
+  short_description: "Turn video strategy evidence into testable trading code"
+  default_prompt: "Use $youtube-trading-research to extract and test this video strategy."

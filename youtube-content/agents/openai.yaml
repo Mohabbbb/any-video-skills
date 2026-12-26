@@ -1,0 +1,4 @@
+interface:
+  display_name: "Any Video — Content & Evidence"
+  short_description: "Multilingual video notes, subtitles and visual evidence"
+  default_prompt: "Use $youtube-content to analyze this video with timestamped evidence."
